@@ -1,6 +1,10 @@
-# noqeri-compress
+# Deflate ()
 
-Part of the Noqeri project ecosystem.
+**Compression.**
+
+## Overview
+
+Deflate provides compression and decompression utilities for reducing and restoring data size.
 
 ## License
 

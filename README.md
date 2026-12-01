@@ -1,4 +1,4 @@
-# Deflate ()
+# Deflate (noqeri-compress)
 
 **Compression.**
 
